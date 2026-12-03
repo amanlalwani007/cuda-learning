@@ -5,10 +5,11 @@ internals.
 
 ## Contents
 
-- [docs/cuda-tutorial.md](docs/cuda-tutorial.md) — complete tutorial: execution
-  and memory models, core kernel patterns (reduction, tiled matmul, stencil),
-  streams and graphs, profiling, and the driver/launch/memory internals below
-  the CUDA API.
+- [docs/](docs/README.md) — topic-wise, in-depth tutorial (12 chapters):
+  hardware architecture, execution model, compiler/PTX/SASS, memory hierarchy,
+  synchronization and atomics, kernel patterns, streams and graphs,
+  performance and profiling, driver/WDDM internals, virtual and unified
+  memory, debugging and numerics, plus a cheat sheet.
 
 ## Build and run
 
