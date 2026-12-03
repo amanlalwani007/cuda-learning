@@ -627,6 +627,8 @@ A 1D blur/Laplacian needs neighbors, so each block loads its tile plus a
 halo:
 
 ```cpp
+constexpr int BLOCK = 256;
+
 __global__ void blur1d(const float *in, float *out, int n) {
     __shared__ float s[BLOCK + 2];
     int gid = blockIdx.x * BLOCK + threadIdx.x;
