@@ -1,0 +1,18 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.ptx
+*.cubin
+*.fatbin
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
